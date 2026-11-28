@@ -1,0 +1,19 @@
+name: LLM Regression Tests
+on:
+  push:
+    branches: [main]
+  pull_request:
+jobs:
+  llm-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Unit tests
+        run: npm test
+      - name: LLM quality gate
+        run: npm run test:llm
+        env:
+          MIN_PASS_RATE: 90

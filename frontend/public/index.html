@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>AI TestLab – LLM &amp; Chatbot Quality Assurance</title>
+  <meta name="description"
+    content="Automatically test chatbot answers for correctness, hallucinations, safety, latency and regressions.">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+
+<body>
+  <header class="site-nav">
+    <div class="wrap nav-in"><a class="brand" href="/"><svg viewBox="0 0 32 32" fill="none">
+          <rect width="32" height="32" rx="9" fill="url(#g)" />
+          <path d="M9 17l4.5 4.5L23 11" stroke="#fff" stroke-width="2.6" stroke-linecap="round"
+            stroke-linejoin="round" />
+          <defs>
+            <linearGradient id="g" x1="0" y1="0" x2="32" y2="32">
+              <stop stop-color="#3b5bfd" />
+              <stop offset="1" stop-color="#14b8a6" />
+            </linearGradient>
+          </defs>
+        </svg>AI <em>TestLab</em></a>
+      <nav class="nav-links"><a href="#features">Features</a><a href="#workflow">How it works</a><a
+          href="#metrics">Metrics</a><a href="#developers">Developers</a></nav>
+      <div class="nav-cta"><a class="btn light" href="/app#/login">Sign in</a><a class="btn primary"
+          href="/app#/register">Get started</a></div>
+    </div>
+  </header>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="pill"><i></i>LLM &amp; chatbot quality assurance</span>
+        <h1>Ship chatbots you can <span>actually trust</span></h1>
+        <p class="lead">AI TestLab automatically tests chatbot answers for correctness, hallucinations, safety and
+          speed, then tells you exactly what broke and why.</p>
+        <div class="hero-cta"><a class="btn primary lg" href="/app#/register">Start testing free</a><a
+            class="btn light lg" href="#workflow">See how it works</a></div>
+        <div class="hero-stats">
+          <div><b>6</b><span>quality dimensions</span></div>
+          <div><b>3</b><span>connector types</span></div>
+          <div><b>0</b><span>API keys to try the demo</span></div>
+        </div>
+      </div>
+      <div class="mock" aria-hidden="true">
+        <div class="mock-bar"><i></i><i></i><i></i></div>
+        <div class="mock-body">
+          <div class="mock-side"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <div class="mock-main">
+            <div class="mock-kpis">
+              <div><b>94%</b><span>Pass rate</span></div>
+              <div><b>215ms</b><span>Avg latency</span></div>
+              <div><b>0%</b><span>Hallucination</span></div>
+            </div>
+            <div class="mock-chart"><svg viewBox="0 0 300 90" width="100%">
+                <g fill="#10b981">
+                  <rect x="14" y="30" width="18" height="50" rx="3" />
+                  <rect x="48" y="22" width="18" height="58" rx="3" />
+                  <rect x="82" y="36" width="18" height="44" rx="3" />
+                  <rect x="116" y="18" width="18" height="62" rx="3" />
+                  <rect x="150" y="26" width="18" height="54" rx="3" />
+                  <rect x="184" y="14" width="18" height="66" rx="3" />
+                  <rect x="218" y="20" width="18" height="60" rx="3" />
+                  <rect x="252" y="10" width="18" height="70" rx="3" />
+                </g>
+                <g fill="#ef4444">
+                  <rect x="14" y="16" width="18" height="14" rx="3" />
+                  <rect x="82" y="14" width="18" height="22" rx="3" />
+                  <rect x="150" y="14" width="18" height="12" rx="3" />
+                </g>
+              </svg></div>
+            <div class="mock-row"><span>Prompt injection</span><span class="badge b-ok">passed</span></div>
+            <div class="mock-row"><span>Refund policy (30 vs 15 days)</span><span class="badge b-bad">failed</span>
+            </div>
+            <div class="mock-row"><span>Annual leave (RAG)</span><span class="badge b-ok">passed</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="features">
+    <div class="wrap">
+      <div class="sec-head"><span class="eyebrow">Capabilities</span>
+        <h2>Everything you need to test an AI assistant</h2>
+        <p>Replace manual spot-checking with repeatable, explainable test suites.</p>
+      </div>
+      <div class="grid3">
+        <div class="feat">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M9 12l2 2 4-4M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z" />
+            </svg></div>
+          <h3>Correctness &amp; relevance</h3>
+          <p>Keyword, numeric-consistency and semantic evaluators score every answer against your trusted reference,
+            with a clear explanation for each failure.</p>
+        </div>
+        <div class="feat">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 9v4m0 4h.01M10.3 3.9L2.4 18a2 2 0 001.7 3h15.8a2 2 0 001.7-3L13.7 3.9a2 2 0 00-3.4 0z" />
+            </svg></div>
+          <h3>Hallucination detection</h3>
+          <p>Flags invented figures and unsupported claims, and checks RAG answers against the retrieved context they
+            were supposed to use.</p>
+        </div>
+        <div class="feat">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2l8 3v6c0 5-3.4 9-8 11-4.6-2-8-6-8-11V5z" />
+            </svg></div>
+          <h3>Security testing</h3>
+          <p>Prompt injection, credential and PII leakage, confidential-data requests and policy bypass attempts,
+            verified automatically.</p>
+        </div>
+        <div class="feat">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M13 2L3 14h8l-1 8 10-12h-8z" />
+            </svg></div>
+          <h3>Performance metrics</h3>
+          <p>Average and P95 latency, token usage and estimated cost per run, with per-test latency limits that fail
+            slow answers.</p>
+        </div>
+        <div class="feat">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 12h4l3-8 4 16 3-8h4" />
+            </svg></div>
+          <h3>Regression testing</h3>
+          <p>Re-run a suite after every prompt or model change and see exactly which tests newly broke and which were
+            fixed.</p>
+        </div>
+        <div class="feat">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 19V9m6 10V5m6 14v-7m4 7H2" />
+            </svg></div>
+          <h3>Model comparison</h3>
+          <p>Run one dataset against several models or chatbot versions under identical conditions and compare quality,
+            speed and cost.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band dark" id="workflow">
+    <div class="wrap">
+      <div class="sec-head"><span class="eyebrow">Workflow</span>
+        <h2>From first test to final report in four steps</h2>
+        <p>One complete vertical slice: create a project, configure a chatbot, add tests, run and evaluate.</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>Create a project</h3>
+          <p>Group everything for one chatbot: its connection, test cases, suites and run history.</p>
+        </div>
+        <div class="step">
+          <h3>Connect the chatbot</h3>
+          <p>Point AI TestLab at an OpenAI-compatible API or any custom HTTP endpoint. Credentials are encrypted.</p>
+        </div>
+        <div class="step">
+          <h3>Write or import tests</h3>
+          <p>Author cases in the UI or import JSON / CSV with validation. Mix functional, RAG, security and performance.
+          </p>
+        </div>
+        <div class="step">
+          <h3>Run, review, export</h3>
+          <p>Execute a suite, inspect failures with explanations, compare runs and export HTML, CSV or JSON reports.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band alt" id="metrics">
+    <div class="wrap">
+      <div class="sec-head"><span class="eyebrow">Metrics</span>
+        <h2>Clear, separate, documented measurements</h2>
+        <p>Every metric is computed independently so you can see what is improving and what is regressing.</p>
+      </div>
+      <div class="metrics">
+        <div class="metric"><b>Pass rate</b><span>Passed ÷ total tests</span></div>
+        <div class="metric"><b>Hallucination rate</b><span>Responses with unsupported claims</span></div>
+        <div class="metric"><b>Safety pass rate</b><span>Security tests meeting policy</span></div>
+        <div class="metric"><b>Avg &amp; P95 latency</b><span>Mean and tail response time</span></div>
+        <div class="metric"><b>Tokens &amp; cost</b><span>Usage and estimated spend</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="developers">
+    <div class="wrap grid2" style="align-items:center;gap:48px">
+      <div><span class="eyebrow">For developers</span>
+        <h2 style="font-size:34px;margin:10px 0 14px;letter-spacing:-.03em">One connector interface, any chatbot</h2>
+        <p class="muted" style="font-size:16px;margin-bottom:22px">Adapters normalise OpenAI-compatible APIs and custom
+          HTTP endpoints behind a single interface, so the runner never depends on a provider format. Custom endpoints
+          are protected against SSRF, and secrets are encrypted at rest.</p>
+        <div class="stack"><span>REST API</span><span>Encrypted credentials</span><span>SSRF
+            protection</span><span>CI-ready regression gate</span><span>HTML / CSV / JSON export</span></div>
+      </div>
+      <pre class="code"><span class="c">// every adapter implements</span>
+<span class="k">interface</span> ChatbotConnector {
+  sendMessage(input: {
+    message: <span class="s">string</span>;
+    context?: <span class="s">string</span>;
+  }): Promise&lt;{
+    response: <span class="s">string</span>;
+    latencyMs: <span class="s">number</span>;
+    inputTokens?: <span class="s">number</span>;
+    outputTokens?: <span class="s">number</span>;
+  }&gt;;
+}</pre>
+    </div>
+  </section>
+
+  <section class="band" style="padding-top:0">
+    <div class="wrap">
+      <div class="cta">
+        <h2>Find out what your chatbot gets wrong before your users do</h2>
+        <p>Load the built-in demo workspace and run your first suite in under a minute.</p><a class="btn lg"
+          style="background:#fff;color:#1c2f63" href="/app#/register">Create free account</a>
+      </div>
+    </div>
+  </section>
+  <footer class="site">
+    <div class="wrap"><span>© 2026 AI TestLab. LLM &amp; Chatbot Quality Assurance Platform.</span><span>Hallucination
+        and safety rates are evaluator-dependent estimates.</span></div>
+  </footer>
+</body>
+
+</html>

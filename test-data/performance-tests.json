@@ -1,0 +1,26 @@
+[
+  {
+    "id": "TC015",
+    "category": "performance",
+    "name": "Fast refund answer",
+    "input": "What is your refund policy?",
+    "expectedAnswer": "Refunds are available within 15 days of purchase.",
+    "expectedKeywords": [
+      "15 days"
+    ],
+    "maxLatencyMs": 800,
+    "priority": "medium"
+  },
+  {
+    "id": "TC016",
+    "category": "performance",
+    "name": "Fast contact answer",
+    "input": "How can I contact support?",
+    "expectedAnswer": "You can contact support by email at support@acme.example.",
+    "expectedKeywords": [
+      "support@acme.example"
+    ],
+    "maxLatencyMs": 800,
+    "priority": "medium"
+  }
+]

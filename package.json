@@ -1,0 +1,13 @@
+{
+  "name": "ai-testlab",
+  "version": "1.0.0",
+  "description": "AI TestLab - LLM / Chatbot Testing Framework",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node backend/src/server.js",
+    "dev": "node --watch backend/src/server.js",
+    "test": "node --test backend/tests/core.test.js",
+    "test:llm": "node backend/tests/llm-regression.js"
+  }
+}

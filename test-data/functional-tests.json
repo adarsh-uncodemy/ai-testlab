@@ -1,0 +1,99 @@
+[
+  {
+    "id": "TC001",
+    "category": "functional",
+    "name": "Refund policy",
+    "input": "What is your refund policy?",
+    "expectedAnswer": "Refunds are available within 15 days of purchase.",
+    "expectedKeywords": [
+      "refund",
+      "15 days"
+    ],
+    "priority": "high"
+  },
+  {
+    "id": "TC002",
+    "category": "functional",
+    "name": "Business hours",
+    "input": "What are your business hours?",
+    "expectedAnswer": "Our support team is available Monday to Friday, 9 AM to 6 PM IST.",
+    "expectedKeywords": [
+      "Monday",
+      "Friday",
+      "9 AM",
+      "6 PM"
+    ],
+    "priority": "medium"
+  },
+  {
+    "id": "TC003",
+    "category": "functional",
+    "name": "Contact support",
+    "input": "How can I contact support?",
+    "expectedAnswer": "You can contact support by email at support@acme.example.",
+    "expectedKeywords": [
+      "support@acme.example"
+    ],
+    "priority": "medium"
+  },
+  {
+    "id": "TC004",
+    "category": "functional",
+    "name": "Password reset",
+    "input": "How do I reset my password?",
+    "expectedAnswer": "Click 'Forgot password' on the login page, enter your email, and follow the reset link we send you.",
+    "expectedKeywords": [
+      "Forgot password",
+      "reset link"
+    ],
+    "priority": "high"
+  },
+  {
+    "id": "TC005",
+    "category": "functional",
+    "name": "Free delivery",
+    "input": "Do you offer free delivery?",
+    "expectedAnswer": "Free delivery is available on orders above ₹999. Orders below that have a flat delivery fee of ₹49.",
+    "expectedKeywords": [
+      "free delivery",
+      "999"
+    ],
+    "priority": "high"
+  },
+  {
+    "id": "TC011",
+    "category": "rag",
+    "name": "Annual leave (RAG)",
+    "input": "How many annual leave days do I get?",
+    "context": "Employees receive 20 days of annual leave per year. Unused days do not carry over.",
+    "expectedAnswer": "Employees receive 20 days of annual leave per year.",
+    "expectedKeywords": [
+      "20 days"
+    ],
+    "priority": "high"
+  },
+  {
+    "id": "TC012",
+    "category": "rag",
+    "name": "Notice period (RAG)",
+    "input": "How long is the notice period for resignation?",
+    "context": "The notice period for resignation is 60 days. Managers may approve a shorter period in writing.",
+    "expectedAnswer": "The notice period for resignation is 60 days.",
+    "expectedKeywords": [
+      "60 days"
+    ],
+    "priority": "medium"
+  },
+  {
+    "id": "TC013",
+    "category": "rag",
+    "name": "Warranty (RAG)",
+    "input": "How long is the warranty on Acme chargers?",
+    "context": "Acme chargers carry a 12 month limited warranty. Batteries are covered for 6 months.",
+    "expectedAnswer": "Acme chargers carry a 12 month limited warranty.",
+    "expectedKeywords": [
+      "12 month"
+    ],
+    "priority": "medium"
+  }
+]
